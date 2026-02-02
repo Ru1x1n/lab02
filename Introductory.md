@@ -1,0 +1,1 @@
+Hallo, ich heiße Ruixin Duan. Ich komme aus China. Danke.
